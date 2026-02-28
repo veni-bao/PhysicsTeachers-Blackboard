@@ -1,12 +1,26 @@
 # Prerequisites
 *.d
 
+# cache
+**/*cache*
+
+# portable zips
+**/*.zip
+
 # Compiled Object files
 *.slo
 *.lo
 *.o
 *.obj
 
+# Agent Memory
+.iflow/
+./iflow/*
+
+# Windows Executables
+*.exe
+./build/*
+./build/*/*
 # Precompiled Headers
 *.gch
 *.pch

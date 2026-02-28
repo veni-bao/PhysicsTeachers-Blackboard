@@ -1,0 +1,3 @@
+D:\cmake\bin\cmake.exe -E rm -f CMakeFiles\PhysicsBlackboard.dir/objects.a
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\PhysicsBlackboard.dir/objects.a @CMakeFiles\PhysicsBlackboard.dir\objects1.rsp
+D:\Qt\Tools\mingw1310_64\bin\g++.exe -mwindows -Wl,--whole-archive CMakeFiles\PhysicsBlackboard.dir/objects.a -Wl,--no-whole-archive -o PhysicsBlackboard.exe -Wl,--out-implib,libPhysicsBlackboard.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\PhysicsBlackboard.dir\linkLibs.rsp
